@@ -1,0 +1,33 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>사진 백업</title><meta name="description" content="폰의 사진을 내 구글 드라이브에 백업하고 용량을 비워 주는 가족용 안드로이드 앱"><meta name="robots" content="noindex"><meta name="theme-color" content="#f3f5fb">
+<link rel="stylesheet" href="style.css">
+<main>
+<header class="top"><h1>사진 백업</h1><p>사진은 내 구글 드라이브에 두고, 폰은 가볍게</p></header>
+<a class="go" href="photo-backup.apk" download>앱 받기</a>
+<p class="note">안드로이드 폰에서 눌러 주세요 <span id="v"></span></p>
+
+<h2>설치하기</h2>
+<ol>
+<li><h3>위의 ‘앱 받기’를 누르세요</h3><p>‘유해할 수 있는 파일’이라고 나오면 ‘무시하고 다운로드’를 누릅니다. 플레이스토어 밖에서 받는 앱이면 늘 나오는 안내예요.</p></li>
+<li><h3>받은 파일을 누르고 ‘설치’를 누르세요</h3><p>안 보이면 ‘내 파일 → 다운로드’에 있어요.</p></li>
+<li><h3>앱의 ‘설정’에서 구글 드라이브를 연결하세요</h3><p>본인 구글 아이디로 로그인하고 ‘허용’을 누릅니다.</p></li>
+</ol>
+
+<h2>설치가 막히면</h2>
+<details><summary>‘보안 위험 자동 차단’이라고 나와요 (삼성)</summary><p>설정 → 보안 및 개인정보 보호 → 보안 위험 자동 차단을 잠깐 끄고 설치하세요. 설치가 끝나면 꼭 다시 켜 주세요.</p></details>
+<details><summary>‘출처를 알 수 없는 앱’이라고 나와요</summary><p>그 창에서 ‘설정’을 누르고 ‘이 출처 허용’을 켠 다음, 뒤로 돌아가 ‘설치’를 누르세요.</p></details>
+<details><summary>아이폰에도 되나요?</summary><p>안드로이드 폰에서만 돼요.</p></details>
+
+<div class="warn"><h3>처음에는 몇 장만 해 보세요</h3><p>‘백업하기’는 드라이브에 똑같이 올라간 사진을 폰에서 지워요. 지운 사진은 폰 휴지통에 남지 않아요. ‘골라서 백업하기’에서 ‘백업만 하기’를 고르면 폰에도 그대로 남습니다.</p></div>
+
+<h2>이 앱이 하는 일</h2>
+<ul>
+<li>고른 사진과 동영상을 <b>본인의</b> 구글 드라이브 ‘사진 백업’ 폴더에 올립니다.</li>
+<li>똑같이 올라간 것을 확인한 다음에만 폰에서 지웁니다.</li>
+<li>백업한 사진을 날짜, 사람, 장소별로 보여 줍니다.</li>
+<li>구글 드라이브는 이 앱이 올린 파일만 볼 수 있고, 다른 파일은 볼 수 없습니다.</li>
+</ul>
+<footer><a href="privacy.html">개인정보처리방침</a></footer>
+</main>
+<script>fetch('version.json').then(r=>r.json()).then(v=>{document.getElementById('v').textContent='· '+v.name+' 버전, '+Math.round(v.size/1e6)+'MB'}).catch(()=>{})</script>
+</html>
