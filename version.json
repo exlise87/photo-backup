@@ -1,8 +1,8 @@
 {
- "code": 12,
- "name": "5.4",
- "note": "새 이름 하나둘셋, 움직이는 배경 30가지, 사진 예쁘게와 가리기",
- "file": "photo-backup-12.apk",
- "size": 88458063,
- "sha256": "2dff1c2ccd46bde91e7d7222a8c04cd4a1ba1147bfcf49dbc0c0852166c8d488"
+ "code": 13,
+ "name": "5.5",
+ "note": "성격대로 노는 아이들, 가운데에 고정된 홈과 색 고르기, 똑같은 사진 지우기, 옛날 사진 스캔",
+ "file": "photo-backup-13.apk",
+ "size": 88986683,
+ "sha256": "1f2a1dbb47de5411c271dcdf1ddf15f6058c71824be0a2e77bb2dc9f9898bf4a"
 }
