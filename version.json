@@ -1,8 +1,8 @@
 {
- "code": 19,
- "name": "5.6.1",
- "note": "화면꾸미기에서 색을 고르면 메뉴와 단추, 상자까지 앱 전체가 함께 바뀌어요.",
- "file": "photo-backup-19.apk",
- "size": 89180195,
- "sha256": "0925177041228f53cc1b6d8e703efea90429cade5a06a972d2ed23fa0dadd0a1"
+ "code": 20,
+ "name": "5.7.0",
+ "note": "만들기 메뉴에 '추억 만들기'가 생겼어요. 사진과 동영상을 고르면 효과 12가지와 음악을 넣어 영상으로 만들어 줘요.",
+ "file": "photo-backup-20.apk",
+ "size": 89765546,
+ "sha256": "19e63465e39defeb80bde73cc358f74b2ec544ad711808c7b78bc8bf18df8d0f"
 }
