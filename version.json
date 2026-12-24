@@ -1,8 +1,8 @@
 {
- "code": 22,
- "name": "5.8.0",
- "note": "사진 편집에 '얼굴'이 생겼어요. 볼살, 턱선, 눈, 코, 미소, 다크서클을 다듬을 수 있어요.",
- "file": "photo-backup-22.apk",
- "size": 92341908,
- "sha256": "7df0dcf01aa974bb71a6e5fefcb33c20f203d86ac3e70c880af870cd72f116b0"
+ "code": 24,
+ "name": "5.9.0",
+ "note": "아이들이 나와서 누를 곳을 짚어 주는 '따라하기'가 생겼어요. 명절 인사 카드와 스티커도 만들 수 있어요.",
+ "file": "photo-backup-24.apk",
+ "size": 94559320,
+ "sha256": "1acabff01b3d4253546f9dbe7220cd238864f02f561faeff7bda32bc8015a08c"
 }
