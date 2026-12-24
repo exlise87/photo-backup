@@ -1,8 +1,8 @@
 {
- "code": 15,
- "name": "5.5.2",
- "note": "물웅덩이와 낙엽을 톡 치면 첨벙, 바삭 소리가 나요",
- "file": "photo-backup-15.apk",
- "size": 89181407,
- "sha256": "22af0e30b61374b9d67fbb62dfe878c3175eabe897eb11cefe25dd8593c836e9"
+ "code": 16,
+ "name": "5.5.3",
+ "note": "설정에 있던 백업 기능을 백업 메뉴로 모았어요",
+ "file": "photo-backup-16.apk",
+ "size": 89181499,
+ "sha256": "dc21c7185f014aa38d2a35821f4c57b85b7dc1569738d4990aadbae63b02a55a"
 }
