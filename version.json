@@ -1,8 +1,8 @@
 {
- "code": 21,
- "name": "5.7.1",
- "note": "메인 화면 위쪽 단추가 무엇인지 앱을 열면 잠깐 이름을 보여 줘요. 설정에 겹쳐 있던 화면꾸미기는 뺐어요.",
- "file": "photo-backup-21.apk",
- "size": 89768798,
- "sha256": "4848efd381e822478cf239c94ba8f7e825b610efad618ff351bfac230c4e85ab"
+ "code": 22,
+ "name": "5.8.0",
+ "note": "사진 편집에 '얼굴'이 생겼어요. 볼살, 턱선, 눈, 코, 미소, 다크서클을 다듬을 수 있어요.",
+ "file": "photo-backup-22.apk",
+ "size": 92341908,
+ "sha256": "7df0dcf01aa974bb71a6e5fefcb33c20f203d86ac3e70c880af870cd72f116b0"
 }
