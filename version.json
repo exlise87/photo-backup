@@ -1,8 +1,8 @@
 {
- "code": 27,
- "name": "5.11.1",
- "note": "따라하기가 꺼지던 문제를 고치고, 찰칵 소리를 작게 했어요",
- "file": "photo-backup-27.apk",
- "size": 95351104,
- "sha256": "3cbcd4ffba24d5c345905f619ce8182a6fa1a5bacc744d7849571e39c8447297"
+ "code": 28,
+ "name": "5.12.0",
+ "note": "내 캐릭터, 사람 지우기, 동영상·넓게 찍기, 다른 폰으로 찍기가 생겼어요",
+ "file": "photo-backup-28.apk",
+ "size": 96658756,
+ "sha256": "130f28acbd0045592aa2a119f2770cab19dc180d0e5d005e9e4edde315b933a3"
 }
