@@ -1,8 +1,8 @@
 {
- "code": 31,
- "name": "5.13.0",
- "note": "가족 화면은 우리 가족 폰에서만, 새 로딩 화면, 업데이트 내역",
- "file": "photo-backup-31.apk",
- "size": 98519867,
- "sha256": "98288fc7ef2f8bc642a3805beef287e38b358c89df9b646f14744ae7d3a6cad6"
+ "code": 32,
+ "name": "5.13.1",
+ "note": "추억 지도와 지구본, 뒤에서 계속 살펴보기, 작은 소식 글씨",
+ "file": "photo-backup-32.apk",
+ "size": 99408073,
+ "sha256": "1d14fc99c4956b8a53e5f0900e3042e8dfca38f02ea4f09264f35cfbda2333a4"
 }
