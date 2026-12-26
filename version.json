@@ -1,8 +1,8 @@
 {
- "code": 36,
- "name": "5.15",
- "note": "사진 속 얼굴을 닮은 캐릭터를 만들어요. 사람·사물 지우기에서 세 갤러리 사진을 모두 골라요",
- "file": "photo-backup-36.apk",
- "size": 103302735,
- "sha256": "fdf7e9e50e9c3fcd44a3b438324c21c462158ebe7b6d0dba74b42ef379d0458a"
+ "code": 37,
+ "name": "5.16",
+ "note": "사진 속 얼굴을 꼭 닮은 캐리커처로 그려 줘요",
+ "file": "photo-backup-37.apk",
+ "size": 103820597,
+ "sha256": "a4a382a42a6944a266f2b59971d4e10c4848a4df278c975441c469a61717e04d"
 }
