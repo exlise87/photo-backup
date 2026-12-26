@@ -1,8 +1,8 @@
 {
- "code": 29,
- "name": "5.12.1",
- "note": "앱 아이콘이 하트 카메라로 바뀌었어요",
- "file": "photo-backup-29.apk",
- "size": 96630008,
- "sha256": "24e98c375bb723b324dfb6f23d620e92c8567076c20b1b382e9c7b7f647733a7"
+ "code": 30,
+ "name": "5.12.2",
+ "note": "찍고, 꾸미고, 간직하고! 첫 화면 소개 글이 바뀌었어요",
+ "file": "photo-backup-30.apk",
+ "size": 96629408,
+ "sha256": "db98cb0fd55919af30a129252f9d4a4fb051468f7d74cf45b25ef792ca222d09"
 }
