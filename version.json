@@ -1,8 +1,8 @@
 {
- "code": 32,
- "name": "5.13.1",
- "note": "추억 지도와 지구본, 뒤에서 계속 살펴보기, 작은 소식 글씨",
- "file": "photo-backup-32.apk",
- "size": 99408073,
- "sha256": "1d14fc99c4956b8a53e5f0900e3042e8dfca38f02ea4f09264f35cfbda2333a4"
+ "code": 33,
+ "name": "5.13.2",
+ "note": "홈 화면 그림 깨짐 고침, 화면이 더 가볍게 열려요",
+ "file": "photo-backup-33.apk",
+ "size": 99415457,
+ "sha256": "20cf9abd205731bcfb7cdf5cefc29f17648236216159cc5832778d4d531c113d"
 }
