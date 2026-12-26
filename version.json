@@ -1,8 +1,8 @@
 {
- "code": 30,
- "name": "5.12.2",
- "note": "찍고, 꾸미고, 간직하고! 첫 화면 소개 글이 바뀌었어요",
- "file": "photo-backup-30.apk",
- "size": 96629408,
- "sha256": "db98cb0fd55919af30a129252f9d4a4fb051468f7d74cf45b25ef792ca222d09"
+ "code": 31,
+ "name": "5.13.0",
+ "note": "가족 화면은 우리 가족 폰에서만, 새 로딩 화면, 업데이트 내역",
+ "file": "photo-backup-31.apk",
+ "size": 98519867,
+ "sha256": "98288fc7ef2f8bc642a3805beef287e38b358c89df9b646f14744ae7d3a6cad6"
 }
