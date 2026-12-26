@@ -1,8 +1,8 @@
 {
- "code": 28,
- "name": "5.12.0",
- "note": "내 캐릭터, 사람 지우기, 동영상·넓게 찍기, 다른 폰으로 찍기가 생겼어요",
- "file": "photo-backup-28.apk",
- "size": 96658756,
- "sha256": "130f28acbd0045592aa2a119f2770cab19dc180d0e5d005e9e4edde315b933a3"
+ "code": 29,
+ "name": "5.12.1",
+ "note": "앱 아이콘이 하트 카메라로 바뀌었어요",
+ "file": "photo-backup-29.apk",
+ "size": 96630008,
+ "sha256": "24e98c375bb723b324dfb6f23d620e92c8567076c20b1b382e9c7b7f647733a7"
 }
