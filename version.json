@@ -1,8 +1,8 @@
 {
- "code": 37,
- "name": "5.16",
- "note": "사진 속 얼굴을 꼭 닮은 캐리커처로 그려 줘요",
- "file": "photo-backup-37.apk",
- "size": 103820597,
- "sha256": "a4a382a42a6944a266f2b59971d4e10c4848a4df278c975441c469a61717e04d"
+ "code": 38,
+ "name": "5.17",
+ "note": "캐리커처가 더 귀엽고 그림처럼 나와요",
+ "file": "photo-backup-38.apk",
+ "size": 103827141,
+ "sha256": "b27efe5936c65f04e13c4fbed7947b2d854880d80dc17185bcfd593e061ec7f6"
 }
