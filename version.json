@@ -1,8 +1,8 @@
 {
- "code": 43,
- "name": "5.22",
- "note": "자주 쓰는 기능을 폰 홈 화면에 꺼내 두는 위젯이 생겼어요. 드라이브에서 지운 사진도 되살릴 수 있어요",
- "file": "photo-backup-43.apk",
- "size": 90062388,
- "sha256": "b87e846a47e595caac0c74d6dcd61e9ea6792704dd539cd1b7d1465773f37a99"
+ "code": 44,
+ "name": "5.22.1",
+ "note": "설치 안내 화면을 더 알기 쉽게 고쳤어요",
+ "file": "photo-backup-44.apk",
+ "size": 90062612,
+ "sha256": "8a4a968e3256d7e5f0608ce8f1bebac24dd9fa0c2e54d98f4fa30da3e7af782f"
 }

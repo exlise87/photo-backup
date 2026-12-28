@@ -30,3 +30,4 @@ ul li+li{margin-top:8px}
 footer{margin-top:52px;color:var(--sub);font-size:17px}
 .plain h1{font-size:34px;padding:44px 0 8px}
 @media(min-width:640px){.top{border-radius:34px;margin-top:20px}}
+.fam{background:#fff0f5;border-radius:24px;padding:20px 20px 14px;margin:20px 0}.fam h2{margin:0 0 8px}.fam .go{background:#d6336c;box-shadow:0 10px 24px rgba(214,51,108,.28);margin:16px 0 10px}.fam[hidden]{display:none}

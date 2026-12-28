@@ -3,8 +3,10 @@
 <link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon180.png"><link rel="stylesheet" href="style.css">
 <main>
 <header class="top"><h1>하나둘셋</h1><p>찍고, 꾸미고, 간직하고</p></header>
-<a class="go" href="photo-backup.apk" download>앱 받기</a>
+<a class="go" href="photo-backup.apk" id="get" download>앱 받기</a>
 <p class="note">안드로이드 폰에서 눌러 주세요 <span id="v"></span></p>
+
+<div id="fam" class="fam" hidden><h2>우리 가족은 이것도 꼭!</h2><p>앱을 설치한 다음, 이 화면으로 돌아와서 눌러 주세요. 가족이 나오는 화면으로 바뀌어요. 이미 설치했다면 지금 누르면 돼요.</p><a class="go" id="famgo">가족 화면 켜기</a><p class="note">안 열리면 앱의 ‘설정’ 글자를 빠르게 다섯 번 누르고 가족 암호를 넣으세요</p></div>
 
 <h2>설치하기</h2>
 <ol>
@@ -13,7 +15,6 @@
 <li><h3>앱의 ‘설정’에서 구글 드라이브를 연결하세요</h3><p>본인 구글 아이디로 로그인하고 ‘허용’을 누릅니다.</p></li>
 </ol>
 
-<div id="fam" hidden><h2>마지막으로 한 번만</h2><p class="note">설치가 끝나면 이 화면으로 돌아와서 눌러 주세요</p><a class="go" id="famgo">가족 화면 켜기</a><p class="note">안 열리면 앱의 ‘설정’ 글자를 빠르게 다섯 번 누르고 가족 암호를 넣으세요</p></div>
 
 <h2>설치가 막히면</h2>
 <details><summary>‘보안 위험 자동 차단’이라고 나와요 (삼성)</summary><p>설정 → 보안 및 개인정보 보호 → 보안 위험 자동 차단을 잠깐 끄고 설치하세요. 설치가 끝나면 꼭 다시 켜 주세요.</p></details>
@@ -36,6 +37,9 @@
 </ul>
 <footer><a href="privacy.html">개인정보처리방침</a></footer>
 </main>
-<script>{const k=new URLSearchParams(location.search).get('g');if(k&&/^[\w-]{6,40}$/.test(k)){document.getElementById('fam').hidden=false;document.getElementById('famgo').href='intent://family?k='+k+'#Intent;scheme=hanadulset;package=family.photobackup;S.browser_fallback_url='+encodeURIComponent(location.href)+';end'}}</script>
+<script>{const k=new URLSearchParams(location.search).get('g');if(k&&/^[\w-]{6,40}$/.test(k)){const $=i=>document.getElementById(i),fam=$('fam');fam.hidden=false;$('famgo').href='intent://family?k='+k+'#Intent;scheme=hanadulset;package=family.photobackup;S.browser_fallback_url='+encodeURIComponent(location.href)+';end';
+// 앱이 처음 열릴 때 이 주소를 찾아 가족 화면을 켠다. 복사가 안 되는 브라우저에서는 위 단추로 켠다.
+let got=false;$('get').addEventListener('click',()=>{got=true;const u=location.origin+location.pathname+'?g='+k,put=e=>{e.clipboardData.setData('text/plain',u);e.clipboardData.setData('text/html','<a href="'+u+'">'+u+'</a>');e.preventDefault()};document.addEventListener('copy',put);try{document.execCommand('copy')}catch(e){}document.removeEventListener('copy',put)});
+document.addEventListener('visibilitychange',()=>{if(got&&!document.hidden)fam.scrollIntoView({behavior:'smooth',block:'center'})})}}</script>
 <script>fetch('version.json').then(r=>r.json()).then(v=>{document.getElementById('v').textContent='· '+v.name+' 버전, '+Math.round(v.size/1e6)+'MB'}).catch(()=>{})</script>
 </html>
