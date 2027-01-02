@@ -1,8 +1,8 @@
 {
- "code": 54,
- "name": "5.30.2",
- "note": "사진보기 구분, 꾹 눌러 지우기, 지우면 다음 사진",
- "file": "photo-backup-54.apk",
- "size": 90922430,
- "sha256": "9d0905316f71bf666ebe7f91c92c7a2c23e25bb7ee4f27c103ff641fc8e57fe6"
+ "code": 55,
+ "name": "5.30.3",
+ "note": "움직임을 줄인 폰에서도 시작 화면이 나오고 첫 화면이 움직임",
+ "file": "photo-backup-55.apk",
+ "size": 90922350,
+ "sha256": "7e1f7031e08919173d55bb47d4e4c2dc004dc39cdfbf714d4afb8f88ba1eb340"
 }
