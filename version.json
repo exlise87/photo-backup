@@ -1,8 +1,8 @@
 {
- "code": 53,
- "name": "5.30.1",
- "note": "어르신 모드 사진보기와 찍기 단추",
- "file": "photo-backup-53.apk",
- "size": 90919842,
- "sha256": "e5d19fd48e6f5f5a453d9beb1b9552aa901cbf94716e307c3b1a2d3e6355eda6"
+ "code": 54,
+ "name": "5.30.2",
+ "note": "사진보기 구분, 꾹 눌러 지우기, 지우면 다음 사진",
+ "file": "photo-backup-54.apk",
+ "size": 90922430,
+ "sha256": "9d0905316f71bf666ebe7f91c92c7a2c23e25bb7ee4f27c103ff641fc8e57fe6"
 }
