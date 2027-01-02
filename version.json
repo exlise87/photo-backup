@@ -1,8 +1,8 @@
 {
- "code": 47,
- "name": "5.25",
- "note": "네컷, 단체, 인물, 음식 찍기와 필름, 움직이는 사진이 생겼어요",
- "file": "photo-backup-47.apk",
- "size": 90207592,
- "sha256": "1a0cfc1116fb570366f34ffd61729d2d833bf5a63a58bfbecaf2a0cb9b429429"
+ "code": 48,
+ "name": "5.26",
+ "note": "카메라로 찍으면 잡티를 저절로 지우고 피부가 더 매끄러워졌어요",
+ "file": "photo-backup-48.apk",
+ "size": 90209180,
+ "sha256": "1b5327ebcd96d084368ee89bd83d8bccf1995c33cc149279f2aa98b8940024c6"
 }
