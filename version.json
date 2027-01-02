@@ -1,8 +1,8 @@
 {
- "code": 55,
- "name": "5.30.3",
- "note": "움직임을 줄인 폰에서도 시작 화면이 나오고 첫 화면이 움직임",
- "file": "photo-backup-55.apk",
- "size": 90922350,
- "sha256": "7e1f7031e08919173d55bb47d4e4c2dc004dc39cdfbf714d4afb8f88ba1eb340"
+ "code": 56,
+ "name": "5.31",
+ "note": "카메라로 큐알코드 읽기",
+ "file": "photo-backup-56.apk",
+ "size": 95910224,
+ "sha256": "64eb32437559a8b88501b52510fd1924b311c2b69ed317ab36cc76c8f5931d39"
 }
